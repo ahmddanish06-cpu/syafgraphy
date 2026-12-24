@@ -138,9 +138,9 @@
     <div class="section" style="text-align: center;">
       <h2 style="color:white" class="section-title">Need to Check Rates First?</h2>
       <p style="color:bisque" class="section-subtitle">Review starting rates, estimate extra hours or read common questions before sending your enquiry.</p>
-      <a style="color:white" href="packages.html" class="btn" style="margin: 4px;">Open Price Calculator</a>
-      <a style="color:white" href="addons.html" class="btn btn-outline" style="margin: 4px;">View Add-Ons</a>
-      <a style="color:white" href="faq.html" class="btn btn-outline" style="margin: 4px;">Read FAQ</a>
+      <a href="packages.html" class="btn" style="color: white; margin: 4px;">Open Price Calculator</a>
+      <a href="addons.html" class="btn btn-outline" style="color: white; border-color: white; margin: 4px;">View Add-Ons</a>
+      <a href="faq.html" class="btn btn-outline" style="color: white; border-color: white; margin: 4px;">Read FAQ</a>
     </div>
 
   </div>
@@ -160,8 +160,7 @@
       <a href="addons.html">Add-Ons</a> |
       <a href="testimonials.html">Testimonials</a> |
       <a href="faq.html">FAQ</a> |
-      <a href="group.html">Group Members</a> 
-
+      <a href="group.html">Group Members</a>
     </p>
     <p>
       Instagram: <a href="https://instagram.com/syafgraphy" target="_blank">@syafgraphy</a> |
@@ -170,7 +169,7 @@
     </p>
     <div class="footer-disclaimer">
       <p><strong>Academic Disclaimer:</strong> This website is developed strictly for educational purposes as part of the IMD318 group project (UiTM KCDIM110 5B). It is not the official commercial website of Syafgraphy.</p>
-      <p>&copy; 2026 Syafgraphy Project Team (IMD318). Best viewed in Google Chrome, Microsoft Edge, or Mozilla Firefox.</p>
+      <p>&copy; 2026 Syafgraphy Project Team (IMD318). Best viewed in Google Chrome, Microsoft Edge, or Mozilla Firefox at 1366&times;768 resolution or higher. Last updated: 24 December 2026.</p>
     </div>
   </div>
 
@@ -265,7 +264,7 @@
         if (service === "Sports Coverage") {
           depositNote = "From RM30.00 (20% of RM150.00 starting rate)";
         } else if (service === "Wedding Coverage") {
-          depositNote = "From RM170.00 (20% of RM850.00 starting rate)"; 
+          depositNote = "From RM170.00 (20% of RM850.00 starting rate)";
         }
         addSummaryLine(summaryDiv, "Full Name", name);
         addSummaryLine(summaryDiv, "Phone / WhatsApp", phone);
@@ -292,19 +291,8 @@
           waMessage += "\nNotes / Add-Ons: " + notes;
         }
 
-        var waNumber = ""; // Optional: masukkan no. WhatsApp Syafgraphy tanpa '+' (cth: 60123456789)
-        var waFloat = document.getElementById("whatsapp-float");
-        if (!waNumber && waFloat) {
-          var floatHref = waFloat.getAttribute("href") || "";
-          var phoneMatch = floatHref.match(/(?:wa\.me\/|phone=)(\d+)/);
-          if (phoneMatch) {
-            waNumber = phoneMatch[1];
-          }
-        }
-
-        var waUrl = waNumber
-          ? "https://wa.me/" + waNumber + "?text=" + encodeURIComponent(waMessage)
-          : "https://wa.me/?text=" + encodeURIComponent(waMessage);
+        var waNumber = (typeof WHATSAPP_NUMBER !== "undefined" && WHATSAPP_NUMBER) ? WHATSAPP_NUMBER : "60137073016";
+        var waUrl = "https://wa.me/" + waNumber + "?text=" + encodeURIComponent(waMessage);
 
         waLink.setAttribute("href", waUrl);
         successBox.style.display = "block";
