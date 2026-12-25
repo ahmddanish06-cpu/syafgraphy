@@ -1,0 +1,307 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Before &amp; After | Syafgraphy Photography</title>
+  <meta name="description" content="Interactive Before and After photo editing showcase by Syafgraphy. Move your cursor to compare the original shot with the Adobe Lightroom edited version." />
+  <meta name="keywords" content="Syafgraphy before and after, Lightroom editing Penang, photo retouching showcase" />
+  <meta name="author" content="Group 2" />
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" type="text/css" href="css/style.css" />
+  <style type="text/css">
+    /*<![CDATA[*/
+    .ba-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+      margin-top: 10px;
+    }
+    .ba-card {
+      background-color: #ffffff;
+      border: 1px solid #e5e2da;
+      border-radius: 2px;
+      padding: 18px;
+      box-shadow: 0 8px 22px rgba(20, 20, 20, 0.05);
+    }
+    .ba-card h3 {
+      font-size: 1.25rem;
+      margin: 14px 0 4px 0;
+      color: #141414;
+    }
+    .ba-card p {
+      font-size: 0.88rem;
+      color: #555555;
+      margin: 0;
+    }
+    .ba-container {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background-color: #141414;
+      cursor: ew-resize;
+      user-select: none;
+      -webkit-user-select: none;
+      border: 1px solid #2b2b2b;
+    }
+    .ba-img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      pointer-events: none;
+    }
+    /* Temporary filter to preview an unedited/flat look until you upload real RAW exports */
+    .ba-img.raw-demo {
+      filter: saturate(0.45) contrast(0.82) brightness(0.92);
+    }
+    .ba-before-wrap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      clip-path: inset(0 50% 0 0);
+      pointer-events: none;
+    }
+    .ba-handle {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 2px;
+      background-color: #c5a880;
+      pointer-events: none;
+      z-index: 4;
+    }
+    .ba-knob {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background-color: #141414;
+      border: 2px solid #c5a880;
+      color: #faf9f6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      letter-spacing: -1px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    }
+    .ba-label {
+      position: absolute;
+      bottom: 12px;
+      padding: 4px 10px;
+      background-color: rgba(20, 20, 20, 0.82);
+      color: #faf9f6;
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border: 1px solid rgba(197, 168, 128, 0.7);
+      z-index: 3;
+      pointer-events: none;
+    }
+    .ba-label-left {
+      left: 12px;
+    }
+    .ba-label-right {
+      right: 12px;
+    }
+    @media screen and (max-width: 768px) {
+      .ba-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    /*]]>*/
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div id="header">
+    <h1>Syafgraphy</h1>
+    <p>Capturing Authentic Moments &bull; Penang &amp; Northern Malaysia (Est. 2023)</p>
+  </div>
+
+  <!-- NAVIGATION BAR -->
+  <div id="nav">
+    <div class="nav-wrapper">
+      <button id="menu-toggle" type="button">Menu &#9776;</button>
+      <ul id="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="before-after.html" class="active">Before &amp; After</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div id="main" class="container">
+
+    <!-- 1. INTRO -->
+    <div class="section">
+      <h2 style="color:white" class="section-title">Before &amp; After Editing</h2>
+      <p style="color:bisque" class="section-subtitle">Move your cursor across any image below (or swipe on mobile) to compare the <strong>Original</strong> shot on the left with the <strong>Adobe Lightroom Edited</strong> result on the right.</p>
+
+      <div class="ba-grid">
+
+        <!-- COMPARISON 1: WEDDING -->
+        <div class="ba-card">
+          <div class="ba-container">
+            <!-- RIGHT SIDE: EDITED -->
+            <img class="ba-img" src="images/wedding1.jpeg" alt="Edited Wedding Photo by Syafgraphy" />
+            <!-- LEFT SIDE: ORIGINAL (Replace src with your real unedited file and remove raw-demo class) -->
+            <div class="ba-before-wrap">
+              <img class="ba-img raw-demo" src="images/wedding1.jpeg" alt="Original Wedding Photo" />
+            </div>
+            <span class="ba-label ba-label-left">Original</span>
+            <span class="ba-label ba-label-right">Edited</span>
+            <div class="ba-handle"><span class="ba-knob">&#9664;&#9654;</span></div>
+          </div>
+          <h3>Wedding &mdash; Akad Nikah &amp; Sanding</h3>
+          <p>Balanced warm skin tones, softened highlights, and clean minimalist color grading.</p>
+        </div>
+
+        <!-- COMPARISON 2: SPORTS -->
+        <div class="ba-card">
+          <div class="ba-container">
+            <img class="ba-img" src="images/bola1.jpeg" alt="Edited Sports Action Photo by Syafgraphy" />
+            <div class="ba-before-wrap">
+              <img class="ba-img raw-demo" src="images/bola1.jpeg" alt="Original Sports Action Photo" />
+            </div>
+            <span class="ba-label ba-label-left">Original</span>
+            <span class="ba-label ba-label-right">Edited</span>
+            <div class="ba-handle"><span class="ba-knob">&#9664;&#9654;</span></div>
+          </div>
+          <h3>Sports &mdash; Football Action</h3>
+          <p>Enhanced contrast, crisp subject clarity, and vibrant field greens for dynamic impact.</p>
+        </div>
+
+        <!-- COMPARISON 3: CONVOCATION -->
+        <div class="ba-card">
+          <div class="ba-container">
+            <img class="ba-img" src="images/convo2.jpeg" alt="Edited Convocation Portrait by Syafgraphy" />
+            <div class="ba-before-wrap">
+              <img class="ba-img raw-demo" src="images/convo2.jpeg" alt="Original Convocation Portrait" />
+            </div>
+            <span class="ba-label ba-label-left">Original</span>
+            <span class="ba-label ba-label-right">Edited</span>
+            <div class="ba-handle"><span class="ba-knob">&#9664;&#9654;</span></div>
+          </div>
+          <h3>Convocation &mdash; Outdoor Portrait</h3>
+          <p>Natural daylight recovery with timeless, true-to-life robe and skin colors.</p>
+        </div>
+
+        <!-- COMPARISON 4: EVENT -->
+        <div class="ba-card">
+          <div class="ba-container">
+            <img class="ba-img" src="images/event2.jpeg" alt="Edited Event Photo by Syafgraphy" />
+            <div class="ba-before-wrap">
+              <img class="ba-img raw-demo" src="images/event2.jpeg" alt="Original Event Photo" />
+            </div>
+            <span class="ba-label ba-label-left">Original</span>
+            <span class="ba-label ba-label-right">Edited</span>
+            <div class="ba-handle"><span class="ba-knob">&#9664;&#9654;</span></div>
+          </div>
+          <h3>Event &mdash; Official Ceremony</h3>
+          <p>Corrected indoor white balance, lifted shadows, and sharp stage framing.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 2. HOW TO SWAP IN REAL BEFORE PHOTOS NOTE -->
+    <div class="section-grey" style="text-align: center;">
+      <h2 class="section-title">Love This Editing Style?</h2>
+      <p class="section-subtitle">Every Syafgraphy package includes professional Adobe Lightroom color grading and high-resolution delivery via Google Drive.</p>
+      <a href="packages.html" class="btn" style="margin: 4px;">View Packages</a>
+      <a href="booking.html" class="btn btn-outline" style="margin: 4px;">Book a Session</a>
+    </div>
+
+  </div>
+
+  <!-- BACK TO TOP & FLOATING WHATSAPP BUTTON -->
+  <button id="back-to-top" type="button">&uarr; Top</button>
+  <a id="whatsapp-float" href="#" target="_blank">WhatsApp Us</a>
+
+  <!-- FOOTER -->
+  <div id="footer">
+    <p><strong>Syafgraphy</strong> &bull; Penang &amp; Northern Malaysia</p>
+    <p style="margin: 10px 0;">
+      <a href="sports.html">Sports</a> |
+      <a href="event.html">Event</a> |
+      <a href="convocation.html">Convocation</a> |
+      <a href="wedding.html">Wedding</a> |
+      <a href="before-after.html">Before &amp; After</a> |
+      <a href="addons.html">Add-Ons</a> |
+      <a href="testimonials.html">Testimonials</a> |
+      <a href="faq.html">FAQ</a> |
+      <a href="group.html">Group Members</a>
+    </p>
+    <p>
+      Instagram: <a href="https://instagram.com/syafgraphy" target="_blank">@syafgraphy</a> |
+      TikTok: <a href="https://tiktok.com/@syafgraphymy" target="_blank">@syafgraphymy</a> |
+      Email: <a href="mailto:syafgraphy2@gmail.com">syafgraphy2@gmail.com</a>
+    </p>
+    <div class="footer-disclaimer">
+      <p><strong>Academic Disclaimer:</strong> This website is developed strictly for educational purposes as part of the IMD318 group project (UiTM KCDIM110 5B). It is not the official commercial website of Syafgraphy.</p>
+      <p>&copy; 2026 Syafgraphy Project Team (IMD318). Best viewed in Google Chrome, Microsoft Edge, or Mozilla Firefox.</p>
+    </div>
+  </div>
+
+  <script type="text/javascript" src="js/script.js"></script>
+  <script type="text/javascript">
+    //<![CDATA[
+    (function () {
+      var containers = document.querySelectorAll(".ba-container");
+
+      function updateSlider(container, clientX) {
+        var rect = container.getBoundingClientRect();
+        var x = clientX - rect.left;
+        if (x < 0) x = 0;
+        if (x > rect.width) x = rect.width;
+        var percent = (x / rect.width) * 100;
+
+        var beforeWrap = container.querySelector(".ba-before-wrap");
+        var handle = container.querySelector(".ba-handle");
+        if (beforeWrap) {
+          beforeWrap.style.clipPath = "inset(0 " + (100 - percent) + "% 0 0)";
+        }
+        if (handle) {
+          handle.style.left = percent + "%";
+        }
+      }
+
+      for (var i = 0; i < containers.length; i++) {
+        (function (container) {
+          // Hover / move with mouse cursor
+          container.addEventListener("mousemove", function (e) {
+            updateSlider(container, e.clientX);
+          });
+
+          // Touch support for mobile
+          container.addEventListener("touchmove", function (e) {
+            if (e.touches && e.touches.length > 0) {
+              updateSlider(container, e.touches[0].clientX);
+            }
+          }, { passive: true });
+        })(containers[i]);
+      }
+    })();
+    //]]>
+  </script>
+</body>
+</html>
